@@ -7,13 +7,13 @@ permalink: /privacy/
 
 ## GOAT PDF Gizlilik Politikası {#turkce}
 
-Yürürlük: 13 Kasım 2026
+Yürürlük: 13 Aralık 2026
 
 Bu politika, GOAT PDF uygulamasında ("Uygulama") kişisel verilerin nasıl işlendiğini anlatır. Uygulamayı Kemal Ansar geliştirir ve yayımlar; veri sorumlusu odur. Politikadaki "biz", GOAT PDF'i anlatır. İletişim: [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr)
 
 ### Kısaca
 - **Belgelerin telefonunda kalır.** Açma, düzenleme, dönüştürme, tarama ve metin tanıma telefonunda yapılır. Belgelerin sunucularımıza yüklenmez, biz göremeyiz.
-- **AI yalnızca izin verirsen çalışır.** Bir AI özelliğini kullandığında yanıt için gereken metin, sunucumuz üzerinden bir AI hizmet sağlayıcısına gönderilir. Sunucumuz bu metni ve yanıtı saklamaz.
+- **AI yalnızca izin verirsen çalışır.** Bir AI özelliğini kullandığında yanıt için gereken metin, sunucumuz üzerinden Claude yapay zekâ modelinin şirketi Anthropic'e gönderilir. Sunucumuz bu metni ve yanıtı saklamaz.
 - **Hesap yok.** Uygulama ad, e-posta ya da telefon numarası istemez.
 - **Ücretsiz sürümde reklam var.** Reklamlar ancak izin verirsen kişiselleştirilir.
 
@@ -21,7 +21,7 @@ Bu politika, GOAT PDF uygulamasında ("Uygulama") kişisel verilerin nasıl işl
 
 **a) Belgeler ve dosyalar.** Uygulama'ya eklediğin dosyalar telefonundaki uygulama alanında saklanır. Aramada kullanılan dizin ve anlama göre arama modeli de telefonda çalışır. Bu veriler cihazından çıkmaz ve uygulamayla birlikte silinir.
 
-**b) AI özellikleri** (özet, belgeye soru, seçili metinle işlemler, veri çıkarma, ad ve etiket önerisi, çeviri). İlk kullanımda neyin gönderildiğini anlatan bir izin ekranı gösterilir. İzin verirsen:
+**b) AI özellikleri** (özet, belgeye soru, seçili metinle işlemler, veri çıkarma, ad ve etiket önerisi, çeviri). İlk kullanımda neyin ve kime (Anthropic) gönderildiğini anlatan bir izin ekranı gösterilir; izin vermeden hiçbir şey gönderilmez. İzin verirsen:
 - Belgenin metni (dosyanın kendisi değil), seçtiğin metin ve yazdığın soru sunucumuza gönderilir. Taranmış sayfaların metni önce telefonda tanınır.
 - Sunucumuz metni yanıt üretmesi için AI hizmet sağlayıcısına iletir ve yanıtı sana döndürür.
 - Sunucumuz metni ve yanıtı saklamaz. Kayıtlarında yalnızca istek bilgileri tutulur: anonim kullanıcı kimliği, hangi özellik, metin uzunluğu, kullanılan model, süre.
@@ -65,6 +65,8 @@ Veriler yalnızca yukarıdaki amaçlarla, bizim adımıza hizmet veren şu sağl
 - **AI hizmet sağlayıcısı:** Anthropic, PBC (ABD).
 - **RevenueCat:** satın almalar ve Premium kodları.
 - **Apple ve Google:** mağaza satın almaları, kendi koşullarıyla.
+
+Bu sağlayıcılar verileri bizimle yaptıkları sözleşmeler ve veri işleme şartları gereği yalnızca bu amaçlarla işler ve bu politikada anlatılanla aynı ya da eşdeğer düzeyde korur.
 
 Verileri satmayız. Yasal bir zorunluluk olduğunda yetkili makamlara bilgi verebiliriz.
 
@@ -113,13 +115,13 @@ Kemal Ansar · [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr)
 
 ## GOAT PDF Privacy Policy {#english}
 
-Effective: November 13, 2026
+Effective: December 13, 2026
 
 This policy explains how personal data is processed in the GOAT PDF app (the "App"). The App is developed and published by Kemal Ansar, who is the data controller. "We" in this policy means GOAT PDF. Contact: [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr)
 
 ### In short
 - **Your documents stay on your phone.** Opening, editing, converting, scanning and text recognition run on your phone. Your documents are not uploaded to our servers, and we can't see them.
-- **AI works only with your permission.** When you use an AI feature, the text needed for the answer is sent through our server to an AI service provider. Our server doesn't keep that text or the answer.
+- **AI works only with your permission.** When you use an AI feature, the text needed for the answer is sent through our server to Anthropic, the company behind the Claude AI model. Our server doesn't keep that text or the answer.
 - **No account.** The App doesn't ask for your name, e-mail address or phone number.
 - **The free version shows ads.** They are personalized only if you allow it.
 
@@ -127,7 +129,7 @@ This policy explains how personal data is processed in the GOAT PDF app (the "Ap
 
 **a) Documents and files.** Files you add to the App are stored in the App's space on your phone. The search index and the search-by-meaning model run on the phone too. This data doesn't leave your device, and it is deleted with the App.
 
-**b) AI features** (summaries, asking a document, working with selected text, data extraction, name and tag suggestions, translation). Before the first use, a consent screen explains what is sent. If you agree:
+**b) AI features** (summaries, asking a document, working with selected text, data extraction, name and tag suggestions, translation). Before the first use, a consent screen explains what is sent and to whom (Anthropic); nothing is sent without your permission. If you agree:
 - The document's text (not the file itself), the text you select and the question you type are sent to our server. The text of scanned pages is recognized on the phone first.
 - Our server passes the text to the AI service provider to generate the answer, and returns the answer to you.
 - Our server does not keep the text or the answer. Its logs hold only request details: the anonymous user ID, which feature, text length, the model used, duration.
@@ -171,6 +173,8 @@ Data is shared only for the purposes above, with these providers acting on our b
 - **The AI service provider:** Anthropic, PBC (United States).
 - **RevenueCat:** purchases and Premium codes.
 - **Apple and Google:** store purchases, under their own terms.
+
+These providers process the data under their contracts and data processing terms with us, only for these purposes, and protect it to the same or an equal standard as this policy describes.
 
 We don't sell data. We may disclose information to authorities where the law requires it.
 
