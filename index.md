@@ -5,7 +5,7 @@ permalink: /
 
 ## GOAT PDF
 
-Tüm PDF işlerin tek uygulamada · All your PDF work in one app
+Tüm PDF işleriniz tek uygulamada · All your PDF work in one app
 
 - [Gizlilik Politikası](privacy/) · [Privacy Policy](privacy/#english)
 - [Kullanım Şartları](terms/) · [Terms of Use](terms/#english)
