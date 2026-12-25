@@ -7,24 +7,30 @@ permalink: /support/
 
 ## GOAT PDF Destek {#turkce}
 
-Sorun, öneri ya da istek için bize yaz: [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr). Uygulamanın sürümünü (Ayarlar > Hakkında) ve telefonunun modelini eklersen daha hızlı yardımcı olabiliriz.
+Sorun, öneri ya da istek için bize yazın: [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr). Uygulamanın sürümünü (Ayarlar > Hakkında) ve telefonunuzun modelini eklerseniz daha hızlı yardımcı olabiliriz.
 
 **Premium'u başka bir telefonda nasıl kullanırım?**
-Aynı App Store ya da Google Play hesabının açık olduğu telefonda Ayarlar > GOAT PDF Premium > Satın alımları geri yükle'ye dokun.
+Uygulamayı aynı App Store ya da Google Play hesabının açık olduğu telefona kurun; aboneliğiniz kendiliğinden tanınır. Tanınmazsa Ayarlar > GOAT PDF Premium > Satın alımları geri yükle'ye dokunun.
+
+**Ücretsiz deneme nasıl işliyor?**
+Yıllık ve aylık planda ilk 7 gün ücretsizdir; yapay zekâ dışındaki bütün araçları kullanırsınız. Deneme bitmeden en az 24 saat önce iptal ederseniz ücret alınmaz. Etmezseniz abonelik başlar ve AI özellikleri de açılır. Haftalık planda deneme yoktur, her şey hemen açılır.
+
+**Aboneliğim bitince dosyalarıma ne olur?**
+Hepsi uygulamada kalır: açabilir, paylaşabilir, dışa aktarabilir ve silebilirsiniz. Dosya eklemek ve araçları kullanmak yeniden abonelik ister.
 
 **Aboneliğimi nasıl iptal ederim?**
-Abonelikler mağaza hesabından yönetilir; iptal, o dönemin sonunda geçerli olur.
-- iPhone: Ayarlar > adın > Abonelikler ([apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions))
+Abonelikler mağaza hesabınızdan yönetilir; iptal, o dönemin sonunda geçerli olur.
+- iPhone: Ayarlar > adınız > Abonelikler ([apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions))
 - Android: Play Store > profil > Ödemeler ve abonelikler > Abonelikler ([play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions))
 
 **İade alabilir miyim?**
 İadeler mağazanın kurallarına göre yapılır: App Store için [reportaproblem.apple.com](https://reportaproblem.apple.com), Google Play için [Google Play iade talebi](https://support.google.com/googleplay/answer/2479637).
 
 **Belgelerim nerede?**
-Telefonunda, uygulamanın kendi alanında; sunucuya yüklenmez. Uygulamayı silmeden önce saklamak istediğin belgeleri paylaş ya da dışa aktar.
+Telefonunuzda, uygulamanın kendi alanında; sunucuya yüklenmez. Uygulamayı silmeden önce saklamak istediğiniz belgeleri paylaşın ya da dışa aktarın.
 
 **AI özelliklerini nasıl kapatırım?**
-Ayarlar > AI özellikleri.
+Ayarlar > Yapay zekâ özellikleri.
 
 **Verilerimin silinmesini istiyorum.**
 Telefondaki her şey uygulamayla birlikte silinir. Sunucudaki AI sayaçları ve yanıt bildirimleri 90 gün içinde kendiliğinden silinir. Ayrıntılar [Gizlilik Politikası](../privacy/)'nda.
@@ -38,7 +44,13 @@ Telefondaki her şey uygulamayla birlikte silinir. Sunucudaki AI sayaçları ve 
 For problems, suggestions or requests, write to us: [wp@dizayn16.com.tr](mailto:wp@dizayn16.com.tr). Including the app's version (Settings > About) and your phone's model helps us help you faster.
 
 **How do I use Premium on another phone?**
-On a phone signed in to the same App Store or Google Play account, tap Settings > GOAT PDF Premium > Restore purchases.
+Install the app on a phone signed in to the same App Store or Google Play account; your subscription is recognized on its own. If it isn't, tap Settings > GOAT PDF Premium > Restore purchases.
+
+**How does the free trial work?**
+The yearly and monthly plans begin with 7 free days, with every tool but the AI's. Cancel at least 24 hours before they end and nothing is charged. If you don't, the subscription starts and the AI features open too. The weekly plan has no trial: everything opens at once.
+
+**What happens to my files when my subscription ends?**
+They all stay in the app: you can open, share, export and delete them. Adding files and using the tools need a subscription again.
 
 **How do I cancel my subscription?**
 Subscriptions are managed in your store account; cancellation takes effect at the end of the current period.
